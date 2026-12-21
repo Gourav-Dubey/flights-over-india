@@ -5,3 +5,4 @@ __pycache__/
 *.pyc
 spark-warehouse/
 metastore_db/
+logs/ 
