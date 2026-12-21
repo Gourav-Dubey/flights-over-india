@@ -1,0 +1,7 @@
+requests==2.32.*
+boto3==1.35.*
+pyspark==3.5.*
+pandas==2.2.*
+pyarrow==17.*
+psycopg2-binary==2.9.*
+python-dotenv==1.0.*
