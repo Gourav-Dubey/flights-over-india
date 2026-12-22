@@ -1,0 +1,15 @@
+services:
+  warehouse-db:
+    image: postgres:16
+    container_name: flights-db
+    environment:
+      POSTGRES_USER: flights
+      POSTGRES_PASSWORD: flights
+      POSTGRES_DB: flights
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
